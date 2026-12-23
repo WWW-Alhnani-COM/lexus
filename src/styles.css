@@ -201,7 +201,7 @@ button { color: inherit; }
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(90deg, rgb(8 8 7 / 88%) 0%, rgb(8 8 7 / 72%) 31%, rgb(8 8 7 / 34%) 55%, rgb(8 8 7 / 8%) 100%),
+    linear-gradient(270deg, rgb(8 8 7 / 88%) 0%, rgb(8 8 7 / 72%) 31%, rgb(8 8 7 / 34%) 55%, rgb(8 8 7 / 8%) 100%),
     linear-gradient(180deg, rgb(8 8 7 / 18%) 0%, rgb(8 8 7 / 28%) 48%, #10100f 100%);
 }
 .closing-scene::after {
@@ -218,12 +218,18 @@ button { color: inherit; }
   position: relative;
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   overflow: hidden;
   background: transparent;
 }
 .technology-section::before,
 .technology-section::after { content: none; }
-.technology-copy { direction: rtl; }
+.technology-copy {
+  width: min(470px, 48%);
+  margin-left: auto;
+  direction: rtl;
+  text-align: right;
+}
 .technology-copy h2 { color: #f1ede4; }
 .technology-copy > p:not(.section-kicker) { max-width: 370px; color: #aaa69d; font-size: 13px; line-height: 2.1; }
 .outline-link { display: inline-flex; gap: 20px; align-items: center; margin-top: 26px; border-bottom: 1px solid #9c8359; padding: 0 0 12px; color: var(--gold-light); font-size: 12px; }
@@ -360,12 +366,14 @@ h1, h2, h3 { font-family: var(--font-display); }
   .feature-grid { grid-template-columns: 1fr; gap: 10px; }
   .feature-card { min-height: 330px; padding: 25px; }
   .technology-section { min-height: 620px; padding: 95px 8%; background-position: 66% center; }
+  .technology-copy { width: min(100%, 470px); margin-left: auto; text-align: right; }
   .technology-section::before { background: linear-gradient(90deg, rgb(8 8 7 / 84%) 0%, rgb(8 8 7 / 62%) 55%, rgb(8 8 7 / 24%) 100%), linear-gradient(0deg, rgb(8 8 7 / 48%), transparent 55%); }
   .technology-art { min-height: 260px; }
   .ring-one { width: 250px; }
   .ring-two { width: 190px; }
   .closing-scene { background-position: 66% center; }
-  .technology-section { min-height: 620px; padding: 95px 8% 80px; }
+  .technology-section { min-height: 620px; padding: 95px 8% 80px; justify-content: flex-end; }
+  .technology-copy { width: 100%; margin-left: auto; text-align: right; }
   .site-footer {
     min-height: 0;
     padding: 30px 7% 26px;

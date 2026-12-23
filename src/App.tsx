@@ -120,7 +120,7 @@ function App() {
             />
           </div>
 
-          <div className="chapter-copy" key={chapterIndex}>
+          <div className={`chapter-copy ${chapter.side}`} key={chapterIndex}>
             <p className="chapter-eyebrow">{chapter.eyebrow}</p>
             <h1>{chapter.title.split('\n').map((line) => <span key={line}>{line}</span>)}</h1>
             <p className="chapter-description">{chapter.description}</p>

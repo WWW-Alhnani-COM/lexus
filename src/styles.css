@@ -275,7 +275,6 @@ h1, h2, h3 { font-family: var(--font-display); }
   .intro-content { width: 100%; }
   .intro-model-logo { width: clamp(155px, 42vw, 230px); left: 8%; bottom: 5%; max-height: 90px; }
   .intro-content h2, .section-heading h2, .technology-copy h2 { font-size: 43px; }
-  .intro-number { font-size: 27vw; bottom: -18px; left: 3%; }
   .feature-section { padding: 80px 7%; }
   .section-heading { display: block; margin-bottom: 35px; }
   .section-lead { margin-top: 20px; }

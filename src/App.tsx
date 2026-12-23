@@ -180,11 +180,6 @@ function App() {
           <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة</p>
           <a className="outline-link" href="#top">العودة إلى الأعلى <span>↑</span></a>
         </div>
-        <div className="technology-art" aria-hidden="true">
-          <div className="art-ring ring-one" />
-          <div className="art-ring ring-two" />
-          <div className="art-core">LX<br /><small>700h</small></div>
-        </div>
       </section>
 
       <footer className="site-footer">

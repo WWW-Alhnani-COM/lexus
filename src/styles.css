@@ -73,13 +73,13 @@ button { color: inherit; }
 }
 .studio-glow, .studio-floor { display: none; }
 .experience-meta {
-  position: absolute; top: 117px; left: 7.1%; right: 7.1%;
+  position: absolute; z-index: 3; top: 117px; left: 7.1%; right: 7.1%;
   display: flex; justify-content: space-between; color: #8f8b83;
   font: 10px Inter, sans-serif; letter-spacing: .19em;
 }
 .chapter-copy {
   position: absolute; z-index: 3; top: 29%; right: 9%; width: min(34%, 470px);
-  direction: rtl; text-align: right; animation: copy-enter .45s ease both;
+  direction: rtl; text-align: right; animation: none;
 }
 .chapter-copy-moving { will-change: transform; }
 .chapter-eyebrow, .section-kicker {
@@ -198,7 +198,7 @@ button { color: inherit; }
       linear-gradient(180deg, rgb(8 8 8 / 70%) 0%, rgb(8 8 8 / 36%) 43%, rgb(8 8 8 / 14%) 70%, rgb(8 8 8 / 68%) 100%),
       linear-gradient(90deg, rgb(8 8 8 / 28%), transparent 70%);
   }
-  .chapter-copy { top: 17%; right: 7%; width: 86%; }
+  .chapter-copy { top: 17%; right: 7%; width: 72%; }
   .chapter-copy h1 { font-size: clamp(39px, 11vw, 58px); line-height: 1.28; }
   .chapter-eyebrow { margin-bottom: 12px; font-size: 10px; }
   .chapter-description { max-width: 290px; margin-top: 9px; font-size: 11px; line-height: 1.9; }

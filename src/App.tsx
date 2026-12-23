@@ -68,6 +68,7 @@ function App() {
 
   const chapterIndex = progress < 0.34 ? 0 : progress < 0.68 ? 1 : 2;
   const chapter = chapters[chapterIndex];
+  const copyTravel = window.innerWidth <= 680 ? 14 : 48;
   return (
     <main>
       <header className="site-header">
@@ -109,7 +110,7 @@ function App() {
             <span>LEXUS LX 700h</span>
             <span>2025 · HYBRID ELECTRIC</span>
           </div>
-          <div className="chapter-copy chapter-copy-moving" key={chapterIndex} style={{ transform: `translate3d(${-progress * 48}vw, 0, 0)` }}>
+          <div className="chapter-copy chapter-copy-moving" key={chapterIndex} style={{ transform: `translate3d(${-progress * copyTravel}vw, 0, 0)` }}>
             <p className="chapter-eyebrow">{chapter.eyebrow}</p>
             <h1>{chapter.title.split('\n').map((line) => <span key={line}>{line}</span>)}</h1>
             <p className="chapter-description">{chapter.description}</p>

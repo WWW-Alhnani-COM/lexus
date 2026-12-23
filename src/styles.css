@@ -189,14 +189,25 @@ button { color: inherit; }
 .feature-card p { max-width: 280px; margin: 0; font-size: 12px; line-height: 2; color: rgb(255 255 255 / 82%); }
 
 .technology-section {
-  min-height: 610px; padding: 115px 11%; display: grid; grid-template-columns: 1fr 1fr;
-  align-items: center; gap: 7%; background: #171716; overflow: hidden;
+  min-height: clamp(650px, 76vw, 820px); padding: 120px 11%;
+  position: relative; display: flex; align-items: center; overflow: hidden; isolation: isolate;
+  background: #111110 url('/images/experience-beyond-driving.jpg') 62% center / cover no-repeat;
+}
+.technology-section::before {
+  content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(8 8 7 / 88%) 0%, rgb(8 8 7 / 72%) 31%, rgb(8 8 7 / 34%) 55%, rgb(8 8 7 / 8%) 100%),
+    linear-gradient(0deg, rgb(8 8 7 / 48%) 0%, transparent 42%, rgb(8 8 7 / 20%) 100%);
+}
+.technology-section::after {
+  content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 48% 70% at 83% 50%, rgb(199 168 115 / 12%), transparent 76%);
 }
 .technology-copy { direction: rtl; }
 .technology-copy h2 { color: #f1ede4; }
 .technology-copy > p:not(.section-kicker) { max-width: 370px; color: #aaa69d; font-size: 13px; line-height: 2.1; }
 .outline-link { display: inline-flex; gap: 20px; align-items: center; margin-top: 26px; border-bottom: 1px solid #9c8359; padding: 0 0 12px; color: var(--gold-light); font-size: 12px; }
-.technology-art { min-height: 380px; position: relative; display: grid; place-items: center; }
+.technology-art { display: none; }
 .art-ring { position: absolute; border: 1px solid rgb(199 168 115 / 30%); border-radius: 50%; aspect-ratio: 1; }
 .ring-one { width: min(32vw, 360px); }
 .ring-two { width: min(24vw, 270px); border-color: rgb(199 168 115 / 18%); }
@@ -280,7 +291,8 @@ h1, h2, h3 { font-family: var(--font-display); }
   .section-lead { margin-top: 20px; }
   .feature-grid { grid-template-columns: 1fr; gap: 10px; }
   .feature-card { min-height: 330px; padding: 25px; }
-  .technology-section { padding: 80px 8%; grid-template-columns: 1fr; gap: 20px; }
+  .technology-section { min-height: 620px; padding: 95px 8%; background-position: 66% center; }
+  .technology-section::before { background: linear-gradient(90deg, rgb(8 8 7 / 84%) 0%, rgb(8 8 7 / 62%) 55%, rgb(8 8 7 / 24%) 100%), linear-gradient(0deg, rgb(8 8 7 / 48%), transparent 55%); }
   .technology-art { min-height: 260px; }
   .ring-one { width: 250px; }
   .ring-two { width: 190px; }

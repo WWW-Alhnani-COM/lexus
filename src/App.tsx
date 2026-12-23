@@ -137,7 +137,7 @@ function App() {
           <h2>حضورٌ لا يحتاج<br />إلى تعريف</h2>
           <p>من أول خط في التصميم إلى آخر لمسة في المقصورة، صُممت LX لتمنحك إحساساً مختلفاً بالطريق</p>
         </div>
-        <img className="intro-model-logo" src="/brand/lx-700h.svg" alt="Lexus LX 700h" />
+        <img className="intro-model-logo" src="/brand/lexus-logo.svg" alt="Lexus LX 700h" />
       </section>
 
       <section className="feature-section" id="performance" ref={performanceRef}>

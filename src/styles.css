@@ -188,21 +188,41 @@ button { color: inherit; }
 .feature-card h3 { margin: 0 0 9px; font-family: var(--font-display); font-size: 19px; font-weight: 500; color: #fff; }
 .feature-card p { max-width: 280px; margin: 0; font-size: 12px; line-height: 2; color: rgb(255 255 255 / 82%); }
 
-.technology-section {
-  min-height: clamp(650px, 76vw, 820px); padding: 120px 11%;
-  position: relative; display: flex; align-items: center; overflow: hidden; isolation: isolate;
+.closing-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background: #111110 url('/images/experience-beyond-driving.jpg') 62% center / cover no-repeat;
 }
-.technology-section::before {
-  content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+.closing-scene::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
   background:
     linear-gradient(90deg, rgb(8 8 7 / 88%) 0%, rgb(8 8 7 / 72%) 31%, rgb(8 8 7 / 34%) 55%, rgb(8 8 7 / 8%) 100%),
-    linear-gradient(0deg, rgb(8 8 7 / 48%) 0%, transparent 42%, rgb(8 8 7 / 20%) 100%);
+    linear-gradient(180deg, rgb(8 8 7 / 18%) 0%, rgb(8 8 7 / 28%) 48%, #10100f 100%);
 }
-.technology-section::after {
-  content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
-  background: radial-gradient(ellipse 48% 70% at 83% 50%, rgb(199 168 115 / 12%), transparent 76%);
+.closing-scene::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 48% 52% at 83% 35%, rgb(199 168 115 / 13%), transparent 76%);
 }
+.technology-section {
+  min-height: clamp(650px, 76vw, 820px);
+  padding: 120px 11% 105px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: transparent;
+}
+.technology-section::before,
+.technology-section::after { content: none; }
 .technology-copy { direction: rtl; }
 .technology-copy h2 { color: #f1ede4; }
 .technology-copy > p:not(.section-kicker) { max-width: 370px; color: #aaa69d; font-size: 13px; line-height: 2.1; }
@@ -213,10 +233,58 @@ button { color: inherit; }
 .ring-two { width: min(24vw, 270px); border-color: rgb(199 168 115 / 18%); }
 .art-core { width: 135px; height: 135px; border-radius: 50%; display: grid; place-content: center; text-align: center; border: 1px solid rgb(199 168 115 / 60%); color: var(--gold-light); font: 26px var(--font-numeric); letter-spacing: .12em; }
 .art-core small { font: 10px var(--font-numeric); margin-top: 8px; }
-.site-footer { min-height: 120px; padding: 30px 7.1%; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #10100f; border-top: 1px solid rgb(255 255 255 / 8%); }
-.footer-brand .brand-word { font-size: 13px; }
-.site-footer p, .site-footer > span { color: #77746d; font-size: 10px; }
-.site-footer > span { font: 9px var(--font-numeric); letter-spacing: .12em; }
+.site-footer {
+  min-height: 150px;
+  padding: 30px 7.1%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "brand nav copy" "brand tagline copy";
+  align-items: center;
+  column-gap: clamp(24px, 4vw, 64px);
+  row-gap: 12px;
+  position: relative;
+  background: linear-gradient(180deg, rgb(16 16 15 / 68%) 0%, #10100f 100%);
+}
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 7.1%;
+  right: 7.1%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(199 168 115 / 38%), transparent);
+}
+.footer-brand { grid-area: brand; }
+.footer-brand .brand-logo { width: 132px; }
+.footer-nav {
+  grid-area: nav;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(16px, 2.6vw, 38px);
+  direction: rtl;
+}
+.footer-nav a {
+  color: #b7b1a5;
+  font-size: 11px;
+  transition: color .2s ease;
+}
+.footer-nav a:hover { color: var(--gold-light); }
+.site-footer p {
+  grid-area: tagline;
+  margin: 0;
+  color: #77746d;
+  font-size: 10px;
+  text-align: center;
+}
+.site-footer > span {
+  grid-area: copy;
+  color: #77746d;
+  font: 9px var(--font-numeric);
+  letter-spacing: .12em;
+  text-align: right;
+  direction: ltr;
+}
 
 @keyframes copy-enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes scroll-dot { 0% { opacity: 0; transform: translateY(0); } 45% { opacity: 1; } 100% { opacity: 0; transform: translateY(10px); } }
@@ -296,9 +364,21 @@ h1, h2, h3 { font-family: var(--font-display); }
   .technology-art { min-height: 260px; }
   .ring-one { width: 250px; }
   .ring-two { width: 190px; }
-  .site-footer { padding: 27px 7%; flex-wrap: wrap; }
-  .site-footer p { order: 3; width: 100%; margin: 0; }
-  .site-footer > span { font-size: 8px; }
+  .closing-scene { background-position: 66% center; }
+  .technology-section { min-height: 620px; padding: 95px 8% 80px; }
+  .site-footer {
+    min-height: 0;
+    padding: 30px 7% 26px;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "brand copy" "nav nav" "tagline tagline";
+    row-gap: 22px;
+  }
+  .site-footer::before { left: 7%; right: 7%; }
+  .footer-brand .brand-logo { width: 112px; }
+  .footer-nav { justify-content: flex-start; gap: 22px; }
+  .footer-nav a { font-size: 10px; }
+  .site-footer p { text-align: right; font-size: 10px; }
+  .site-footer > span { font-size: 7px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

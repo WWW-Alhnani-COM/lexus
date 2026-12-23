@@ -173,20 +173,30 @@ function App() {
         </div>
       </section>
 
-      <section className="technology-section" id="technology">
-        <div className="technology-copy">
-          <p className="section-kicker"><span /> تجربة تتجاوز القيادة</p>
-          <h2>كل رحلة،<br /><em>بمستوى آخر</em></h2>
-          <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة</p>
-          <a className="outline-link" href="#top">العودة إلى الأعلى <span>↑</span></a>
-        </div>
-      </section>
+      <div className="closing-scene">
+        <section className="technology-section" id="technology">
+          <div className="technology-copy">
+            <p className="section-kicker"><span /> تجربة تتجاوز القيادة</p>
+            <h2>كل رحلة،<br /><em>بمستوى آخر</em></h2>
+            <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة</p>
+            <a className="outline-link" href="#top">العودة إلى الأعلى <span>↑</span></a>
+          </div>
+        </section>
 
-      <footer className="site-footer">
-        <a className="brand footer-brand" href="#top" aria-label="LEXUS — العودة إلى الأعلى"><img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" /></a>
-        <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة</p>
-        <span>© 2025 LEXUS LX 700h EXPERIENCE</span>
-      </footer>
+        <footer className="site-footer">
+          <a className="brand footer-brand" href="#top" aria-label="LEXUS — العودة إلى الأعلى">
+            <img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" />
+          </a>
+          <nav className="footer-nav" aria-label="روابط الفوتر">
+            <a href="#experience">التجربة</a>
+            <a href="#design">التصميم</a>
+            <a href="#performance">الأداء</a>
+            <a href="#technology">التقنيات</a>
+          </nav>
+          <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة</p>
+          <span>© 2025 LEXUS LX 700h EXPERIENCE</span>
+        </footer>
+      </div>
     </main>
   );
 }

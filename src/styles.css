@@ -107,7 +107,7 @@ button { color: inherit; }
 .scroll-hint { display: inline-flex; align-items: center; gap: 12px; }
 .scroll-hint i { width: 18px; height: 28px; border: 1px solid #8d877a; border-radius: 12px; position: relative; }
 .scroll-hint i::after { content: ''; position: absolute; top: 5px; left: 7px; width: 2px; height: 5px; background: var(--gold); animation: scroll-dot 1.4s infinite; }
-.experience-index { justify-self: end; font: 10px var(--font-numeric); letter-spacing: .15em; }
+.experience-index { margin-left: auto; font: 10px var(--font-numeric); letter-spacing: .15em; }
 
 .intro-strip {
   min-height: 570px; padding: 115px 11% 105px; position: relative; overflow: hidden;

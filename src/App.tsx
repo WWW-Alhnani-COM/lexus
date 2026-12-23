@@ -105,7 +105,11 @@ function App() {
             fetchPriority="high"
           />
           <div className="hero-image-overlay" aria-hidden="true" />
-          <div className={`chapter-copy chapter-copy-moving`} key={chapterIndex} style={{ transform: `translate3d(${-progress * 58}vw, 0, 0)` }}>
+          <div className="experience-meta">
+            <span>LEXUS LX 700h</span>
+            <span>2025 · HYBRID ELECTRIC</span>
+          </div>
+          <div className="chapter-copy chapter-copy-moving" key={chapterIndex} style={{ transform: `translate3d(${-progress * 48}vw, 0, 0)` }}>
             <p className="chapter-eyebrow">{chapter.eyebrow}</p>
             <h1>{chapter.title.split('\n').map((line) => <span key={line}>{line}</span>)}</h1>
             <p className="chapter-description">{chapter.description}</p>

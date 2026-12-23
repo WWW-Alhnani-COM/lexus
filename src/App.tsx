@@ -105,6 +105,7 @@ function App() {
             fetchPriority="high"
           />
           <div className="hero-image-overlay" aria-hidden="true" />
+          <div className="hero-content-gradient" aria-hidden="true" />
           <div className="experience-meta">
             <span>LEXUS LX 700h</span>
             <span>2025 · HYBRID ELECTRIC</span>

@@ -7,20 +7,20 @@ const framePath = (index: number) =>
 const chapters = [
   {
     eyebrow: '01 — حضور استثنائي',
-    title: 'الفخامة،\nبلا تنازل.',
-    description: 'تصميم يفرض حضوره من النظرة الأولى. تفاصيل متقنة، وشخصية تجمع القوة بالأناقة الهادئة.',
+    title: 'الفخامة،\nبلا تنازل',
+    description: 'تصميم يفرض حضوره من النظرة الأولى، تفاصيل متقنة، وشخصية تجمع القوة بالأناقة الهادئة',
     side: 'copy-left',
   },
   {
     eyebrow: '02 — حرفية التفاصيل',
-    title: 'كل تفصيلة\nلها حكاية.',
-    description: 'مساحات رحبة، خامات مختارة بعناية، واهتمام بالتفاصيل يجعل كل رحلة تجربة مختلفة.',
+    title: 'كل تفصيلة\nلها حكاية',
+    description: 'مساحات رحبة، خامات مختارة بعناية، واهتمام بالتفاصيل يجعل كل رحلة تجربة مختلفة',
     side: 'copy-right',
   },
   {
     eyebrow: '03 — قوة متزنة',
-    title: 'قوة تتحرك\nبذكاء.',
-    description: 'تجربة LX 700h الهجينة تجمع بين الأداء الواثق والراحة المصممة للرحلات الطويلة.',
+    title: 'قوة تتحرك\nبذكاء',
+    description: 'تجربة LX 700h الهجينة تجمع بين الأداء الواثق والراحة المصممة للرحلات الطويلة',
     side: 'copy-left',
   },
 ] as const;
@@ -73,8 +73,7 @@ function App() {
     <main>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="لكزس — الرئيسية">
-          <span className="brand-mark">L</span>
-          <span className="brand-word">LEXUS</span>
+          <img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" />
         </a>
 
         <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="التنقل الرئيسي">
@@ -121,11 +120,6 @@ function App() {
 
           <div className="experience-bottom">
             <span className="scroll-hint"><i /> مرّر لاكتشاف التجربة</span>
-            <div className="frame-progress" aria-label={`إطار ${frame + 1} من ${TOTAL_FRAMES}`}>
-              <span className="frame-count">{String(frame + 1).padStart(2, '0')}</span>
-              <div className="progress-track"><span style={{ width: `${progress * 100}%` }} /></div>
-              <span className="frame-count">20</span>
-            </div>
             <span className="experience-index">01 / 03</span>
           </div>
         </div>
@@ -135,8 +129,8 @@ function App() {
         <div className="section-kicker"><span /> إرث من التميّز</div>
         <div className="intro-content">
           <p className="intro-label">THE LUXURY SUV</p>
-          <h2>حضورٌ لا يحتاج<br />إلى تعريف.</h2>
-          <p>من أول خط في التصميم إلى آخر لمسة في المقصورة، صُممت LX لتمنحك إحساساً مختلفاً بالطريق.</p>
+          <h2>حضورٌ لا يحتاج<br />إلى تعريف</h2>
+          <p>من أول خط في التصميم إلى آخر لمسة في المقصورة، صُممت LX لتمنحك إحساساً مختلفاً بالطريق</p>
         </div>
         <div className="intro-number">LX<span>700h</span></div>
       </section>
@@ -145,28 +139,28 @@ function App() {
         <div className="section-heading">
           <div>
             <p className="section-kicker"><span /> فلسفة الأداء</p>
-            <h2>قوة بثقة.<br /><em>راحة بلا حدود.</em></h2>
+            <h2>قوة بثقة<br /><em>راحة بلا حدود</em></h2>
           </div>
-          <p className="section-lead">هندسة متوازنة تمنحك إحساساً بالقوة والهدوء، داخل المدينة وخارجها.</p>
+          <p className="section-lead">هندسة متوازنة تمنحك إحساساً بالقوة والهدوء، داخل المدينة وخارجها</p>
         </div>
         <div className="feature-grid">
           <article className="feature-card feature-card-dark">
             <span className="feature-index">01 / POWER</span>
             <div className="feature-symbol">◈</div>
             <h3>أداء هجين متطور</h3>
-            <p>استجابة واثقة تجمع بين محرك الاحتراق والطاقة الكهربائية.</p>
+            <p>استجابة واثقة تجمع بين محرك الاحتراق والطاقة الكهربائية</p>
           </article>
           <article className="feature-card feature-card-light">
             <span className="feature-index">02 / COMFORT</span>
             <div className="feature-symbol">✳</div>
             <h3>راحة استثنائية</h3>
-            <p>تفاصيل داخلية مصممة لتجعل المسافات الطويلة أكثر سلاسة.</p>
+            <p>تفاصيل داخلية مصممة لتجعل المسافات الطويلة أكثر سلاسة</p>
           </article>
           <article className="feature-card feature-card-gold">
             <span className="feature-index">03 / CRAFT</span>
             <div className="feature-symbol">⌁</div>
             <h3>حرفية يابانية</h3>
-            <p>عناية دقيقة بالخامات والتفاصيل، تعكس فلسفة تاكومي.</p>
+            <p>عناية دقيقة بالخامات والتفاصيل، تعكس فلسفة تاكومي</p>
           </article>
         </div>
       </section>
@@ -174,8 +168,8 @@ function App() {
       <section className="technology-section" id="technology">
         <div className="technology-copy">
           <p className="section-kicker"><span /> تجربة تتجاوز القيادة</p>
-          <h2>كل رحلة،<br /><em>بمستوى آخر.</em></h2>
-          <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة.</p>
+          <h2>كل رحلة،<br /><em>بمستوى آخر</em></h2>
+          <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة</p>
           <a className="outline-link" href="#top">العودة إلى الأعلى <span>↑</span></a>
         </div>
         <div className="technology-art" aria-hidden="true">
@@ -186,8 +180,8 @@ function App() {
       </section>
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#top"><span className="brand-mark">L</span><span className="brand-word">LEXUS</span></a>
-        <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة.</p>
+        <a className="brand footer-brand" href="#top" aria-label="LEXUS — العودة إلى الأعلى"><img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" /></a>
+        <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة</p>
         <span>© 2025 LEXUS LX 700h EXPERIENCE</span>
       </footer>
     </main>

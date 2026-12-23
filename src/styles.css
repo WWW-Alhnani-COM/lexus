@@ -196,9 +196,7 @@ h1, h2, h3 { font-family: var(--font-display); }
   .scroll-hint { justify-content: center; }
   .main-nav { gap: 18px; }
   .header-cta { padding: 9px 11px; gap: 8px; }
-  .chapter-copy { right: 6%; width: 38%; }
   .chapter-copy h1 { font-size: clamp(35px, 5.2vw, 58px); }
-  .experience-meta, .experience-bottom { left: 5%; right: 5%; }
   .feature-card { padding: 22px; }
 }
 @media (max-width: 680px) {

@@ -1,32 +1,32 @@
-# Lexus — Interactive Automotive Experience
+# Lexus LX 700h — Interactive Experience
 
-A premium interactive website for the Lexus LX 700h 2025, built with React, Vite and TypeScript.
+Premium Arabic-first, RTL automotive experience for the 2025 Lexus LX 700h.
 
-## Technology
-- React
-- Vite
+## Stack
+- React 19
+- Vite 7
 - TypeScript
+- Native scroll-driven frame sequence (no animation dependency)
 
-## Project direction
-The experience is designed around the five approved vehicle views:
-1. Front Left — 45°
-2. Left Side — 90°
-3. Rear — 180°
-4. Right Side — 90°
-5. Front Right — 45°
+## Experience
+- Responsive luxury navigation with mobile menu.
+- Arabic RTL hero and editorial content sections.
+- Scroll-pinned 20-frame vehicle sequence.
+- Frame index follows scroll progress in both directions.
+- Three editorial chapters, feature cards, and technology section.
+- Champagne-gold accents, charcoal studio palette, Noto Sans Arabic + Inter.
+- Respects reduced-motion preferences.
 
-The hero composition keeps the vehicle to one side with clear space for copy: vehicle on the right at the opening scene, then on the left in the next scene. The studio background remains visually consistent. Scroll-driven frame playback will be implemented after the MP4 frame assets are prepared and reviewed.
+## Vehicle frames
+All 20 frames are stored directly in `public/images/`:
+`ezgif-frame-001.jpg` through `ezgif-frame-020.jpg`.
 
-## Getting started
-The application scaffold is being added in the setup branch. Once available:
+The experience preloads the ordered frame set and displays the corresponding frame according to the scroll position of the pinned experience section.
 
+## Local development
 ```bash
 npm install
 npm run dev
+npm run lint
+npm run build
 ```
-
-## Asset guidance
-Do not commit source videos or large unreviewed frame archives. Place reviewed, optimized sequence assets under `public/` using an ordered naming convention such as `frame-0001.jpg`.
-
-## Project status
-Repository foundation in progress. Final vehicle media, scroll sequence, and visual tuning are intentionally not included yet.

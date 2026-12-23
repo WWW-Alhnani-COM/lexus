@@ -30,6 +30,8 @@ function App() {
   const [frame, setFrame] = useState(0);
   const [progress, setProgress] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [brandOnlyHeader, setBrandOnlyHeader] = useState(false);
+  const performanceRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const images: HTMLImageElement[] = [];
@@ -48,6 +50,7 @@ function App() {
       const nextProgress = distance > 0 ? Math.min(1, travelled / distance) : 0;
       setProgress(nextProgress);
       setFrame(Math.min(TOTAL_FRAMES - 1, Math.round(nextProgress * (TOTAL_FRAMES - 1))));
+      setBrandOnlyHeader(Boolean(performanceRef.current && performanceRef.current.getBoundingClientRect().top <= window.innerHeight * 0.55));
     };
 
     const onScroll = () => {
@@ -68,10 +71,11 @@ function App() {
 
   const chapterIndex = progress < 0.34 ? 0 : progress < 0.68 ? 1 : 2;
   const chapter = chapters[chapterIndex];
+  const centeredHero = window.innerWidth <= 900;
   const copyTravel = window.innerWidth <= 680 ? 14 : 48;
   return (
     <main>
-      <header className="site-header">
+      <header className={`site-header ${brandOnlyHeader ? 'brand-only' : ''}`}>
         <a className="brand" href="#top" aria-label="لكزس — الرئيسية">
           <img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" />
         </a>
@@ -110,7 +114,7 @@ function App() {
             <span>LEXUS LX 700h</span>
             <span>2025 · HYBRID ELECTRIC</span>
           </div>
-          <div className="chapter-copy chapter-copy-moving" key={chapterIndex} style={{ transform: `translate3d(${-progress * copyTravel}vw, 0, 0)` }}>
+          <div className="chapter-copy chapter-copy-moving" key={chapterIndex} style={{ transform: centeredHero ? `translate3d(calc(-50% - ${progress * copyTravel}vw), -50%, 0)` : `translate3d(${-progress * copyTravel}vw, 0, 0)` }}>
             <p className="chapter-eyebrow">{chapter.eyebrow}</p>
             <h1>{chapter.title.split('\n').map((line) => <span key={line}>{line}</span>)}</h1>
             <p className="chapter-description">{chapter.description}</p>
@@ -136,7 +140,7 @@ function App() {
         <div className="intro-number">LX<span>700h</span></div>
       </section>
 
-      <section className="feature-section" id="performance">
+      <section className="feature-section" id="performance" ref={performanceRef}>
         <div className="section-heading">
           <div>
             <p className="section-kicker"><span /> فلسفة الأداء</p>

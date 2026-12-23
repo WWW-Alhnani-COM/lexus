@@ -8,7 +8,7 @@ const chapters = [
   {
     eyebrow: '01 — حضور استثنائي',
     title: 'الفخامة،\nبلا تنازل',
-    description: 'تصميم يفرض حضوره من النظرة الأولى. تفاصيل متقنة، وشخصية تجمع القوة بالأناقة الهادئة',
+    description: 'تصميم يفرض حضوره من النظرة الأولى، تفاصيل متقنة، وشخصية تجمع القوة بالأناقة الهادئة',
     side: 'copy-left',
   },
   {
@@ -139,22 +139,22 @@ function App() {
         <div className="section-heading">
           <div>
             <p className="section-kicker"><span /> فلسفة الأداء</p>
-            <h2>قوة بثقة.<br /><em>راحة بلا حدود.</em></h2>
+            <h2>قوة بثقة<br /><em>راحة بلا حدود</em></h2>
           </div>
-          <p className="section-lead">هندسة متوازنة تمنحك إحساساً بالقوة والهدوء، داخل المدينة وخارجها.</p>
+          <p className="section-lead">هندسة متوازنة تمنحك إحساساً بالقوة والهدوء، داخل المدينة وخارجها</p>
         </div>
         <div className="feature-grid">
           <article className="feature-card feature-card-dark">
             <span className="feature-index">01 / POWER</span>
             <div className="feature-symbol">◈</div>
             <h3>أداء هجين متطور</h3>
-            <p>استجابة واثقة تجمع بين محرك الاحتراق والطاقة الكهربائية.</p>
+            <p>استجابة واثقة تجمع بين محرك الاحتراق والطاقة الكهربائية</p>
           </article>
           <article className="feature-card feature-card-light">
             <span className="feature-index">02 / COMFORT</span>
             <div className="feature-symbol">✳</div>
             <h3>راحة استثنائية</h3>
-            <p>تفاصيل داخلية مصممة لتجعل المسافات الطويلة أكثر سلاسة.</p>
+            <p>تفاصيل داخلية مصممة لتجعل المسافات الطويلة أكثر سلاسة</p>
           </article>
           <article className="feature-card feature-card-gold">
             <span className="feature-index">03 / CRAFT</span>
@@ -168,7 +168,7 @@ function App() {
       <section className="technology-section" id="technology">
         <div className="technology-copy">
           <p className="section-kicker"><span /> تجربة تتجاوز القيادة</p>
-          <h2>كل رحلة،<br /><em>بمستوى آخر.</em></h2>
+          <h2>كل رحلة،<br /><em>بمستوى آخر</em></h2>
           <p>اكتشف عالماً من التقنيات المصممة لتضع الراحة والثقة في قلب كل رحلة</p>
           <a className="outline-link" href="#top">العودة إلى الأعلى <span>↑</span></a>
         </div>
@@ -181,7 +181,7 @@ function App() {
 
       <footer className="site-footer">
         <a className="brand footer-brand" href="#top" aria-label="LEXUS — العودة إلى الأعلى"><img className="brand-logo" src="/brand/lexus-logo.svg" alt="LEXUS" /></a>
-        <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة.</p>
+        <p>تجربة رقمية تحتفي بفلسفة لكزس في الفخامة</p>
         <span>© 2025 LEXUS LX 700h EXPERIENCE</span>
       </footer>
     </main>

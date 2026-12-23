@@ -71,8 +71,8 @@ function App() {
   const vehicleShift = progress < 0.34
     ? 8
     : progress < 0.68
-      ? -8
-      : -10;
+      ? -20
+      : 8;
 
   return (
     <main>

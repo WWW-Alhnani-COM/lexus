@@ -137,7 +137,7 @@ function App() {
           <h2>حضورٌ لا يحتاج<br />إلى تعريف</h2>
           <p>من أول خط في التصميم إلى آخر لمسة في المقصورة، صُممت LX لتمنحك إحساساً مختلفاً بالطريق</p>
         </div>
-        <div className="intro-number">LX<span>700h</span></div>
+        <img className="intro-model-logo" src="/brand/lx-700h.svg" alt="Lexus LX 700h" />
       </section>
 
       <section className="feature-section" id="performance" ref={performanceRef}>
@@ -150,18 +150,21 @@ function App() {
         </div>
         <div className="feature-grid">
           <article className="feature-card feature-card-dark">
+            <img className="feature-image" src="/images/card1.jpg" alt="تفاصيل منظومة الأداء الهجين في لكزس LX 700h" loading="lazy" />
             <span className="feature-index">01 / POWER</span>
             <div className="feature-symbol">◈</div>
             <h3>أداء هجين متطور</h3>
             <p>استجابة واثقة تجمع بين محرك الاحتراق والطاقة الكهربائية</p>
           </article>
           <article className="feature-card feature-card-light">
+            <img className="feature-image" src="/images/card2.jpg" alt="المقصورة الداخلية الفاخرة في لكزس LX 700h" loading="lazy" />
             <span className="feature-index">02 / COMFORT</span>
             <div className="feature-symbol">✳</div>
             <h3>راحة استثنائية</h3>
             <p>تفاصيل داخلية مصممة لتجعل المسافات الطويلة أكثر سلاسة</p>
           </article>
           <article className="feature-card feature-card-gold">
+            <img className="feature-image" src="/images/card3.jpg" alt="تفاصيل الخامات والحرفية اليابانية في لكزس LX 700h" loading="lazy" />
             <span className="feature-index">03 / CRAFT</span>
             <div className="feature-symbol">⌁</div>
             <h3>حرفية يابانية</h3>

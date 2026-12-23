@@ -55,45 +55,33 @@ button { color: inherit; }
 .header-cta span { font: 16px Inter, sans-serif; }
 .menu-toggle { display: none; }
 
-.scroll-experience { height: 360vh; position: relative; background: #1a1a19; }
+.scroll-experience { height: 360vh; position: relative; background: #111110; }
 .experience-sticky {
   position: sticky; top: 0; height: 100svh; min-height: 600px;
-  overflow: hidden; isolation: isolate;
+  overflow: hidden; isolation: isolate; background: #171716;
+}
+.hero-frame {
+  position: absolute; z-index: 0; inset: 0;
+  width: 100%; height: 100%; object-fit: cover; object-position: center 56%;
+  user-select: none; pointer-events: none;
+}
+.hero-image-overlay {
+  position: absolute; z-index: 1; inset: 0; pointer-events: none;
   background:
-    radial-gradient(ellipse at 74% 42%, rgb(102 98 88 / 24%) 0%, transparent 42%),
-    linear-gradient(115deg, #222220 0%, #1c1c1b 46%, #141413 100%);
+    linear-gradient(90deg, rgb(8 8 8 / 76%) 0%, rgb(8 8 8 / 44%) 35%, rgb(8 8 8 / 20%) 68%, rgb(8 8 8 / 48%) 100%),
+    linear-gradient(0deg, rgb(8 8 8 / 66%) 0%, transparent 26%, transparent 68%, rgb(8 8 8 / 46%) 100%);
 }
-.studio-glow {
-  position: absolute; z-index: -1; width: 65vw; height: 62vw; max-height: 90vh;
-  right: 4%; top: 6%; border-radius: 50%;
-  background: radial-gradient(ellipse, rgb(177 163 139 / 13%), rgb(120 116 105 / 5%) 42%, transparent 70%);
-  filter: blur(18px);
-}
-.studio-floor {
-  position: absolute; z-index: -1; left: 0; right: 0; bottom: 0; height: 29%;
-  background: linear-gradient(180deg, transparent, rgb(0 0 0 / 18%) 28%, rgb(0 0 0 / 36%));
-  border-top: 1px solid rgb(255 255 255 / 5%);
-}
+.studio-glow, .studio-floor { display: none; }
 .experience-meta {
-  position: absolute; top: 117px; left: 7.1%; right: 7.1%;
+  position: absolute; z-index: 3; top: 117px; left: 7.1%; right: 7.1%;
   display: flex; justify-content: space-between; color: #8f8b83;
   font: 10px Inter, sans-serif; letter-spacing: .19em;
 }
-.vehicle-wrap {
-  position: absolute; z-index: 1; width: min(66vw, 1030px); height: 66%;
-  right: 1.8%; top: 19%; display: flex; align-items: center; justify-content: center;
-  transition: transform .18s linear; will-change: transform;
-}
-.vehicle-frame {
-  display: block; width: 100%; height: 100%; object-fit: contain;
-  user-select: none; pointer-events: none;
-  filter: drop-shadow(0 25px 30px rgb(0 0 0 / 35%));
-}
 .chapter-copy {
-  position: absolute; z-index: 3; top: 29%; left: 9%; width: min(34%, 470px);
-  direction: rtl; text-align: right; animation: copy-enter .65s ease both;
+  position: absolute; z-index: 3; top: 29%; right: 9%; width: min(34%, 470px);
+  direction: rtl; text-align: right; animation: none;
 }
-.chapter-copy.copy-right { left: auto; right: 9%; }
+.chapter-copy-moving { will-change: transform; }
 .chapter-eyebrow, .section-kicker {
   display: flex; align-items: center; gap: 11px; margin: 0 0 25px;
   color: var(--gold-light); font-size: 11px; letter-spacing: .04em;
@@ -178,9 +166,7 @@ button { color: inherit; }
   .site-header { padding-inline: 5%; }
   .main-nav { gap: 18px; }
   .header-cta { padding: 9px 11px; gap: 8px; }
-  .vehicle-wrap { width: 73vw; right: -2%; }
-  .chapter-copy { left: 6%; width: 38%; }
-  .chapter-copy.copy-right { right: 6%; }
+  .chapter-copy { right: 6%; width: 38%; }
   .chapter-copy h1 { font-size: clamp(35px, 5.2vw, 58px); }
   .experience-meta, .experience-bottom { left: 5%; right: 5%; }
   .feature-card { padding: 22px; }
@@ -206,8 +192,13 @@ button { color: inherit; }
   .scroll-experience { height: 300vh; }
   .experience-sticky { min-height: 580px; }
   .experience-meta { top: 91px; font-size: 8px; letter-spacing: .12em; }
-  .vehicle-wrap { width: 112vw; height: 47%; top: 39%; right: -27%; }
-  .chapter-copy, .chapter-copy.copy-right { top: 17%; left: 7%; right: 7%; width: 86%; }
+  .hero-frame { object-position: 54% center; }
+  .hero-image-overlay {
+    background:
+      linear-gradient(180deg, rgb(8 8 8 / 70%) 0%, rgb(8 8 8 / 36%) 43%, rgb(8 8 8 / 14%) 70%, rgb(8 8 8 / 68%) 100%),
+      linear-gradient(90deg, rgb(8 8 8 / 28%), transparent 70%);
+  }
+  .chapter-copy { top: 17%; right: 7%; width: 72%; }
   .chapter-copy h1 { font-size: clamp(39px, 11vw, 58px); line-height: 1.28; }
   .chapter-eyebrow { margin-bottom: 12px; font-size: 10px; }
   .chapter-description { max-width: 290px; margin-top: 9px; font-size: 11px; line-height: 1.9; }
